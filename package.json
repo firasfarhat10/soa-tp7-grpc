@@ -1,0 +1,22 @@
+{
+  "name": "soa-tp7-grpc",
+  "version": "1.0.0",
+  "description": "TP7 SOA gRPC",
+  "main": "src/start-grpc-server.js",
+  "scripts": {
+    "start:grpc": "node src/start-grpc-server.js",
+    "start:proxy": "node src/start-proxy-server.js",
+    "start:client": "node src/client.js",
+    "test": "node tests/grpc.test.js"
+  },
+  "keywords": [],
+  "author": "Firas Farhat",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.4",
+    "@grpc/proto-loader": "^0.8.1",
+    "express": "^5.2.1",
+    "supertest": "^7.2.2"
+  }
+}
